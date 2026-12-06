@@ -1,6 +1,6 @@
 # Samsung Keyboard (HoneyBoard) for AOSP
 
-The stock **Samsung Keyboard** (One UI 4.1 Core build, `com.samsung.android.honeyboard`) patched to run on AOSP and
+The stock **Samsung Keyboard** (One UI 9.0 Core build, `com.samsung.android.honeyboard`) patched to run on AOSP and
 GSI ROMs. It installs as a normal app: **no root, no Magisk module, no system partition changes.**
 
 > Made By DevCat3 · [github.com/DevCat3](https://github.com/DevCat3)
@@ -47,7 +47,7 @@ Tablet mode shows extra keys such as Ctrl + arrows.
 
 ## Tested on
 
-- Galaxy Tab A7 (SM-T509), DerpFest 13 GSI (Android 13)
+- Tab A7 (SM-T509) (Android 13,14)
 - Phones running Android 16 and Android 17 (reported by testers)
 - HyperOS 3
 
@@ -66,5 +66,5 @@ by Samsung and is provided as-is, without warranty, for personal use. If you are
 removed, open an issue and it will be taken down.
 
 ### Credits
-- [Helicopterr](https://github.com/real-omar)
+- [Seif!](https://github.com/QOS3)
 - [MrDeard](https://github.com/omarheshambadr)
